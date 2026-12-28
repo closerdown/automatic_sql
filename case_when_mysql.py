@@ -64,3 +64,6 @@ for i in range(1, info_len + 1):
 print(f"[+] 유저 정보 ===> {user_info}")
 print("=" * 65)
 check_res(user_info)
+
+
+
